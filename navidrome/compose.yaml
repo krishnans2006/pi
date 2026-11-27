@@ -13,6 +13,8 @@ services:
       # ND_LOGLEVEL: debug
       - ND_ENABLEINSIGHTSCOLLECTOR=false
       - ND_JELLYFIN_ENABLED=true
+      - ND_LISTENBRAINZ_ENABLED=true
+      - ND_LISTENBRAINZ_BASEURL=https://koito.krishy.dev/apis/listenbrainz/1
       - ND_LASTFM_APIKEY=${ND_LASTFM_APIKEY}
       - ND_LASTFM_SECRET=${ND_LASTFM_SECRET}
     volumes:
